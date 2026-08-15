@@ -1,1 +1,7 @@
 this is the file that hase been added to feature1 branch
+
+this is the file that hase been added to feature1 branch
+
+This commit is from the day 4 demo of the git hub
+
+This is the for testing the demo 4 line added or not
